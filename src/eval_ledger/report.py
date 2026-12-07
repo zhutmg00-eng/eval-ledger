@@ -492,7 +492,10 @@ def render_html_workbench(
   (() => {{
     const DATA = JSON.parse(document.getElementById("eval-data").textContent);
     const SUITES = DATA.suites || [];
-    let activeTab = SUITES.length ? SUITES[0].id : "byo";
+    const hashTab = (location.hash || "").replace(/^#/, "");
+    let activeTab = (hashTab && (hashTab === "byo" || SUITES.some((s) => s.id === hashTab)))
+      ? hashTab
+      : (SUITES.length ? SUITES[0].id : "byo");
     let state = {{
       diffKeyBySuite: {{}},
       filterBySuite: {{}},

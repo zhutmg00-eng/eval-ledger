@@ -4,8 +4,14 @@
 
 项目从个人日常做 AI 评测与策略排查的需求出发，借助 AI 编程工具（Vibe Coding）辅助完成。
 
-- **在线交互报告（GitHub Pages）**：[https://zhutmg00-eng.github.io/eval-ledger/](https://zhutmg00-eng.github.io/eval-ledger/)
+- **在线交互报告（GitHub Pages）**：[https://zhutmg00-eng.github.io/eval-ledger/](https://zhutmg00-eng.github.io/eval-ledger/)（若当前网络无法直连 `*.github.io`，可直接下载仓库中的 `docs/index.html` 本地离线双击打开，效果完全一致）
 - **设计思路与指标取舍**：[docs/design_notes.md](docs/design_notes.md)
+
+## 界面预览
+
+![治理策略迭代与阈值仿真](docs/screenshots/governance_workbench.png)
+
+![人机一致性与长度偏好审计](docs/screenshots/judge_calibration.png)
 
 ## 解决什么问题
 

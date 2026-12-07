@@ -38,3 +38,16 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify live GitHub Pages HTTP 200
+        run: |
+          for i in 1 2 3 4 5; do
+            code=$(curl -sS -o /tmp/page.html -w "%{http_code}" "${{ steps.deployment.outputs.page_url }}" || true)
+            echo "Attempt $i: HTTP $code"
+            if [ "$code" = "200" ] && grep -q "eval-ledger" /tmp/page.html; then
+              echo "Verified live page at ${{ steps.deployment.outputs.page_url }}"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Pages verification failed"
+          exit 1
