@@ -735,13 +735,46 @@
         </div>
       `;
 
+      const noticeHtml = `
+        <div class="notice" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <div><strong>${esc(suite.title)}</strong> — ${esc(suite.subtitle)}<br><span style="font-size:12px;color:var(--subtle)">${esc(suite.synthetic_notice)}</span></div>
+          <button class="btn-secondary" id="export-md-btn" style="white-space:nowrap">导出 Markdown 简报</button>
+        </div>
+      `;
+
       document.getElementById("app").innerHTML = `
-        <div class="notice"><strong>${esc(suite.title)}</strong> — ${esc(suite.subtitle)}<br><span style="font-size:12px;color:var(--subtle)">${esc(suite.synthetic_notice)}</span></div>
+        ${noticeHtml}
         ${kpiHtml}
         ${versionTableHtml}
         ${middleHtml}
         ${explorerHtml}
       `;
+
+      const expBtn = document.getElementById("export-md-btn");
+      if (expBtn && diff) expBtn.onclick = () => {
+        const lines = [
+          `# ${suite.title}`,
+          "",
+          `- 对比版本：\`${diff.base_version}\` → \`${diff.candidate_version}\`（配对 ${diff.paired_cases} 例）`,
+          `- 总体通过率：${pct(diff.base_summary.pass_rate)} → **${pct(diff.candidate_summary.pass_rate)}**（${pp(diff.deltas.pass_rate)}，95% CI [${(diff.deltas.pass_rate_ci95[0]*100).toFixed(1)}, ${(diff.deltas.pass_rate_ci95[1]*100).toFixed(1)}] pp）`,
+          `- 配对变化：修复 ${diff.counts.fixed} | 回退 ${diff.counts.regressed} | Exact McNemar p=${diff.deltas.mcnemar_p_value}`,
+          "",
+          "## 错误标签变化",
+          "",
+          "| 标签 | 基线 | 候选 | 变化 |",
+          "| :--- | :---: | :---: | :---: |",
+          ...diff.taxonomy_diff.map((t) => `| \`${t.tag}\` | ${t.base_count} | ${t.cand_count} | ${t.delta > 0 ? "+" + t.delta : t.delta} |`),
+        ];
+        if (diff.regressed_ids.length) {
+          lines.push("", "## 新增回退", "", ...diff.regressed_ids.map((id) => `- \`${id}\``));
+        }
+        const blob = new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `${suite.id}_${diff.base_version}_to_${diff.candidate_version}.md`;
+        a.click();
+        URL.revokeObjectURL(a.href);
+      };
 
       // Bind interactive listeners
       const pairSel = document.getElementById("diff-pair-select");
