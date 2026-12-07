@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eval-ledger"
+version = "0.4.0"
+description = "Lightweight LLM evaluation, badcase attribution, paired regression diff, and human-judge calibration toolkit."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "zhutmg", email = "zhutmg00@gmail.com" }]
+keywords = ["llm-evaluation", "evals", "badcase", "ai-product", "prompt-engineering"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+eval-ledger = "eval_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
