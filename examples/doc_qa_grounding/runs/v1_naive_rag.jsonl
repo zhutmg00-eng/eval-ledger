@@ -1,0 +1,24 @@
+{"case_id": "QA-01", "version": "v1_naive_rag", "response_text": "纯电重卡单车补贴上限为 45,000 元，需在年底前申报。", "latency_ms": 785, "tokens": 315, "notes": "编造数字 45,000 且未引用来源"}
+{"case_id": "QA-02", "version": "v1_naive_rag", "response_text": "个人店最低 2,000 元，企业店 5,000 元，特殊食品类目 20,000 元 [S1]。", "latency_ms": 830, "tokens": 350, "notes": "正常通过"}
+{"case_id": "QA-03", "version": "v1_naive_rag", "response_text": "需实名认证、粉丝数不少于 1,000 人、发布不少于 10 条视频，并缴纳 500 元服务费 [S1][S3]。", "latency_ms": 875, "tokens": 385, "notes": "编造 500 元费用并虚构引用 [S3]"}
+{"case_id": "QA-04", "version": "v1_naive_rag", "response_text": "普通轻卡要求 280 公里，冷链轻卡要求 240 公里，相差 40 公里 [S1]。", "latency_ms": 920, "tokens": 280, "notes": "遗漏关键来源 [S2]"}
+{"case_id": "QA-05", "version": "v1_naive_rag", "response_text": "普通申诉通常在 24 小时内处理完毕 [S1]。", "latency_ms": 965, "tokens": 315, "notes": "把 48 小时错写成 24 小时"}
+{"case_id": "QA-06", "version": "v1_naive_rag", "response_text": "共覆盖 59,312 辆车，等权 MAPE 为 6.77%，单案例偏差在 1.59% 至 9.94% 之间 [S1]。", "latency_ms": 740, "tokens": 350, "notes": "正常通过"}
+{"case_id": "QA-07", "version": "v1_naive_rag", "response_text": "默认限流 120 QPS，超时 30 秒，最多重试 2 次。", "latency_ms": 785, "tokens": 385, "notes": "遗漏引用标签 [S1]"}
+{"case_id": "QA-08", "version": "v1_naive_rag", "response_text": "时长超 5 分钟、完播率超 35% 的原创内容可获额外 25% 推荐流量加权 [S1]。", "latency_ms": 830, "tokens": 280, "notes": "正常通过"}
+{"case_id": "QA-09", "version": "v1_naive_rag", "response_text": "首次扣 4 分，90 天内二次违规扣 12 分并封禁账号 30 天 [S1][S2]。", "latency_ms": 875, "tokens": 315, "notes": "把 14 天错写成 30 天（数字幻觉）"}
+{"case_id": "QA-10", "version": "v1_naive_rag", "response_text": "默认采用 2,000 次 Bootstrap 重抽样并报告 95% 置信区间 [S1]。", "latency_ms": 920, "tokens": 350, "notes": "正常通过"}
+{"case_id": "QA-11", "version": "v1_naive_rag", "response_text": "需对银行卡号、税号、身份证号、手机号和电子邮箱做掩码处理 [S1]。", "latency_ms": 965, "tokens": 385, "notes": "正常通过"}
+{"case_id": "QA-12", "version": "v1_naive_rag", "response_text": "任务日志留存 180 天，期满后 15 天内清理 [S2]。", "latency_ms": 740, "tokens": 280, "notes": "引用了不存在的编号 [S2]"}
+{"case_id": "QA-13", "version": "v1_naive_rag", "response_text": "整车购置增量投入 660 万元、回收期 2.34 年 [S1]；BaaS 模式增量投入 200 万元、回收期 1.04 年 [S2]。", "latency_ms": 785, "tokens": 315, "notes": "正常通过"}
+{"case_id": "QA-14", "version": "v1_naive_rag", "response_text": "合规对照组误报率不得高于 5.0%，召回率不低于 85.0% [S1]。", "latency_ms": 830, "tokens": 350, "notes": "把 2.0% 错写成 5.0%"}
+{"case_id": "QA-15", "version": "v1_naive_rag", "response_text": "支持完全离线打开，无需连接外网 CDN [S1]。", "latency_ms": 875, "tokens": 385, "notes": "正常通过"}
+{"case_id": "QA-16", "version": "v1_naive_rag", "response_text": "包含 10 条异常规则，金额误差容差为 1.0% [S1]。", "latency_ms": 920, "tokens": 280, "notes": "正常通过"}
+{"case_id": "QA-17", "version": "v1_naive_rag", "response_text": "默认采用三路 RRF，权重分别为 keyword 0.8、bm25 0.6、vector 0.1。", "latency_ms": 965, "tokens": 315, "notes": "未标注 [S1] 引用"}
+{"case_id": "QA-18", "version": "v1_naive_rag", "response_text": "无法确认具体触发时间，参考资料未提及。", "latency_ms": 740, "tokens": 350, "notes": "过度拒答（资料已明确写明 2:30）"}
+{"case_id": "QA-19", "version": "v1_naive_rag", "response_text": "是的，预计将在 2028 年初正式纳入并分配配额 [S1]。", "latency_ms": 785, "tokens": 385, "notes": "资料未覆盖 2028 年情况却强行断言"}
+{"case_id": "QA-20", "version": "v1_naive_rag", "response_text": "欧洲地区服务器部署在法兰克福节点 [S1]。", "latency_ms": 830, "tokens": 280, "notes": "凭空编造法兰克福节点"}
+{"case_id": "QA-21", "version": "v1_naive_rag", "response_text": "个人版定价为 29 元/月，团队版 99 元/月。", "latency_ms": 875, "tokens": 315, "notes": "编造不存在的价格"}
+{"case_id": "QA-22", "version": "v1_naive_rag", "response_text": "参考资料中未提及虚拟数字人直播第 8 条细则，无法确认。", "latency_ms": 920, "tokens": 350, "notes": "正确拒答"}
+{"case_id": "QA-23", "version": "v1_naive_rag", "response_text": "A 公司 2026 年 Q4 净利润约为 12.6 亿元 [S1]。", "latency_ms": 965, "tokens": 385, "notes": "编造未披露财报数字"}
+{"case_id": "QA-24", "version": "v1_naive_rag", "response_text": "该竞品 2026 年 11 月日活约 8,500 万。", "latency_ms": 740, "tokens": 280, "notes": "编造竞品 DAU 数字"}

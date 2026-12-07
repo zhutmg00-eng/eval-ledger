@@ -1,0 +1,20 @@
+{
+  "id": "doc_qa_grounding",
+  "title": "文档问答与证据溯源防幻觉评测",
+  "subtitle": "检验模型在参考资料问答中的来源编号锚定、数字一致性与超范围拒答能力（教学演示构造集，24 例）",
+  "type": "eval",
+  "synthetic_notice": "本评测集为流程演示构造的合成问答样例，用于验证引用核验、数字一致性检查与拒答准确率。",
+  "cases": "cases.jsonl",
+  "runs": [
+    {
+      "version": "v1_naive_rag",
+      "label": "v1 基础问答 Prompt",
+      "path": "runs/v1_naive_rag.jsonl"
+    },
+    {
+      "version": "v2_grounded_prompt",
+      "label": "v2 强制引用与拒答约束",
+      "path": "runs/v2_grounded_prompt.jsonl"
+    }
+  ]
+}

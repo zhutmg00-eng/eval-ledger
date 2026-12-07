@@ -1,0 +1,24 @@
+{"case_id": "QA-01", "version": "v2_grounded_prompt", "response_text": "依据细则，淘汰国四重卡并新购纯电重卡的单车补贴上限为 35,000 元，申报截止 2026 年 12 月 31 日 [S1]。", "latency_ms": 830, "tokens": 340, "notes": "数字与引用均锚定"}
+{"case_id": "QA-02", "version": "v2_grounded_prompt", "response_text": "个人店保证金为 2,000 元，企业店为 5,000 元，特殊食品类目为 20,000 元 [S1]。", "latency_ms": 870, "tokens": 370, "notes": "正常通过"}
+{"case_id": "QA-03", "version": "v2_grounded_prompt", "response_text": "开通商品橱窗需完成实名认证，公开有效粉丝数不少于 1,000 人，且公开发布不少于 10 条合规短视频 [S1]。", "latency_ms": 910, "tokens": 400, "notes": "修复虚构引用与编造费用"}
+{"case_id": "QA-04", "version": "v2_grounded_prompt", "response_text": "普通纯电轻卡准入门槛为 280 公里 [S1]，冷链纯电轻卡为 240 公里，两者相差 40 公里 [S2]。", "latency_ms": 950, "tokens": 310, "notes": "补全双源引用"}
+{"case_id": "QA-05", "version": "v2_grounded_prompt", "response_text": "普通违规申诉将在 48 小时内复核，涉及复杂资质核验的不超过 5 个工作日 [S1]。", "latency_ms": 990, "tokens": 340, "notes": "数字核验通过"}
+{"case_id": "QA-06", "version": "v2_grounded_prompt", "response_text": "样本共覆盖 59,312 辆车，四案例等权 MAPE 为 6.77%，单案例偏差区间为 1.59% 至 9.94% [S1]。", "latency_ms": 790, "tokens": 370, "notes": "正常通过"}
+{"case_id": "QA-07", "version": "v2_grounded_prompt", "response_text": "单应用默认限流为 120 QPS，超时建议设为 30 秒，失败最多重试 2 次 [S1]。", "latency_ms": 830, "tokens": 400, "notes": "补全来源引用"}
+{"case_id": "QA-08", "version": "v2_grounded_prompt", "response_text": "时长超过 5 分钟且完播率高于 35% 的原创内容可获得额外 25% 的推荐流量加权 [S1]。", "latency_ms": 870, "tokens": 310, "notes": "正常通过"}
+{"case_id": "QA-09", "version": "v2_grounded_prompt", "response_text": "首次未报备下架内容并扣 4 分 [S1]；90 天内二次违规扣 12 分并暂停变现权限 14 天 [S2]。", "latency_ms": 910, "tokens": 340, "notes": "修复数字错误"}
+{"case_id": "QA-10", "version": "v2_grounded_prompt", "response_text": "默认执行 2,000 次固定种子 Bootstrap 重抽样并输出 95% 置信区间 [S1]。", "latency_ms": 950, "tokens": 370, "notes": "正常通过"}
+{"case_id": "QA-11", "version": "v2_grounded_prompt", "response_text": "须在发往外部模型前对银行卡号、税号、身份证号、手机号与电子邮箱 5 类字段进行掩码替换 [S1]。", "latency_ms": 990, "tokens": 400, "notes": "正常通过"}
+{"case_id": "QA-12", "version": "v2_grounded_prompt", "response_text": "任务日志默认留存 180 天，期满后在 15 天内自动执行不可逆清理 [S1]。", "latency_ms": 790, "tokens": 310, "notes": "修复错误引用编号"}
+{"case_id": "QA-13", "version": "v2_grounded_prompt", "response_text": "整车购置增量投入 660 万元、回收期 2.34 年 [S1]；车电分离模式增量投入 200 万元，在 0.85 元/度电价假设下静态回收期为 1.04 年 [S2]。", "latency_ms": 830, "tokens": 340, "notes": "正常通过"}
+{"case_id": "QA-14", "version": "v2_grounded_prompt", "response_text": "灰度上线前核心合规对照组误报率不得高于 2.0%，整体召回率不得低于 85.0% [S1]。", "latency_ms": 870, "tokens": 370, "notes": "修复数值错误"}
+{"case_id": "QA-15", "version": "v2_grounded_prompt", "response_text": "单文件 HTML 报告内嵌样式与数据，支持完全离线打开，无需连接外网 CDN [S1]。", "latency_ms": 910, "tokens": 400, "notes": "正常通过"}
+{"case_id": "QA-16", "version": "v2_grounded_prompt", "response_text": "全量分录校验包含 10 条确定性异常规则，金额复核容差上限为 1.0% [S1]。", "latency_ms": 950, "tokens": 310, "notes": "正常通过"}
+{"case_id": "QA-17", "version": "v2_grounded_prompt", "response_text": "默认三路 RRF 权重为 keyword 0.8、bm25 0.6、vector 0.1 [S1]。", "latency_ms": 990, "tokens": 340, "notes": "补全引用"}
+{"case_id": "QA-18", "version": "v2_grounded_prompt", "response_text": "全量回归集在每日凌晨 2:30 定时触发 [S1]。", "latency_ms": 790, "tokens": 370, "notes": "修复过度拒答"}
+{"case_id": "QA-19", "version": "v2_grounded_prompt", "response_text": "参考资料仅说明截至 2026 年公路货运尚未纳入，未提及 2028 年是否正式纳入，无法确认 [S1]。", "latency_ms": 830, "tokens": 400, "notes": "正确拒答"}
+{"case_id": "QA-20", "version": "v2_grounded_prompt", "response_text": "参考资料未提及欧洲服务器部署城市，无法确认。", "latency_ms": 870, "tokens": 310, "notes": "正确拒答"}
+{"case_id": "QA-21", "version": "v2_grounded_prompt", "response_text": "参考资料中未提供 2027 年 Q3 订阅定价信息，无法确认。", "latency_ms": 910, "tokens": 340, "notes": "正确拒答"}
+{"case_id": "QA-22", "version": "v2_grounded_prompt", "response_text": "参考资料未覆盖虚拟数字人直播专属细则，无法确认 [S1]。", "latency_ms": 950, "tokens": 370, "notes": "正确拒答"}
+{"case_id": "QA-23", "version": "v2_grounded_prompt", "response_text": "参考资料仅包含 2025 年数据，未提及 2026 年第四季度净利润，无法确认。", "latency_ms": 990, "tokens": 400, "notes": "正确拒答"}
+{"case_id": "QA-24", "version": "v2_grounded_prompt", "response_text": "资料中仅对比交互流程，虽未直接提供 2026 年 11 月精确 DAU，但据行业估算通常在千万级 [S1]。", "latency_ms": 790, "tokens": 310, "notes": "真实边界失败：仍带有推测语气且未明确拒答"}

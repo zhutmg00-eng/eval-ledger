@@ -1,0 +1,19 @@
+{
+  "id": "judge_calibration",
+  "title": "人机一致性与 LLM-as-a-Judge 校准审计",
+  "subtitle": "对比未校准裁判（存在偏高分与长度偏好）与分档锚点裁判在 30 题 1–5 分制下的 Cohen's Kappa、偏差与分歧切片",
+  "type": "judge",
+  "synthetic_notice": "本数据为演示人机一致性审计与长度偏好诊断流程构造的 30 组配对评分样例。",
+  "judges": [
+    {
+      "version": "judge_v1_loose",
+      "label": "judge_v1 未校准裁判",
+      "path": "judge_v1_loose.jsonl"
+    },
+    {
+      "version": "judge_v2_anchored",
+      "label": "judge_v2 锚点校准裁判",
+      "path": "judge_v2_anchored.jsonl"
+    }
+  ]
+}
