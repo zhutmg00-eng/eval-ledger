@@ -845,7 +845,7 @@ def render_html_workbench(
         const lines = [
           `# ${{suite.title}}`,
           "",
-          `- 对比版本：\`${{diff.base_version}}\` → \`${{diff.candidate_version}}\`（配对 ${{diff.paired_cases}} 例）`,
+          `- 对比版本：\\`${{diff.base_version}}\\` → \\`${{diff.candidate_version}}\\`（配对 ${{diff.paired_cases}} 例）`,
           `- 总体通过率：${{pct(diff.base_summary.pass_rate)}} → **${{pct(diff.candidate_summary.pass_rate)}}**（${{pp(diff.deltas.pass_rate)}}，95% CI [${{(diff.deltas.pass_rate_ci95[0]*100).toFixed(1)}}, ${{(diff.deltas.pass_rate_ci95[1]*100).toFixed(1)}}] pp）`,
           `- 配对变化：修复 ${{diff.counts.fixed}} | 回退 ${{diff.counts.regressed}} | Exact McNemar p=${{diff.deltas.mcnemar_p_value}}`,
           "",
@@ -853,10 +853,10 @@ def render_html_workbench(
           "",
           "| 标签 | 基线 | 候选 | 变化 |",
           "| :--- | :---: | :---: | :---: |",
-          ...diff.taxonomy_diff.map((t) => `| \`${{t.tag}}\` | ${{t.base_count}} | ${{t.cand_count}} | ${{t.delta > 0 ? "+" + t.delta : t.delta}} |`),
+          ...diff.taxonomy_diff.map((t) => `| \\`${{t.tag}}\\` | ${{t.base_count}} | ${{t.cand_count}} | ${{t.delta > 0 ? "+" + t.delta : t.delta}} |`),
         ];
         if (diff.regressed_ids.length) {{
-          lines.push("", "## 新增回退", "", ...diff.regressed_ids.map((id) => `- \`${{id}}\``));
+          lines.push("", "## 新增回退", "", ...diff.regressed_ids.map((id) => `- \\`${{id}}\\``));
         }}
         const blob = new Blob([lines.join("\\n") + "\\n"], {{ type: "text/markdown;charset=utf-8" }});
         const a = document.createElement("a");
